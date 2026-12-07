@@ -2432,6 +2432,7 @@ export class OpenAICodexAppServerProvider implements ApiProvider {
   ): Record<string, unknown> {
     return {
       threadId,
+      excludeTurns: true,
       ...(config.model ? { model: config.model } : {}),
       ...(config.model_provider ? { modelProvider: config.model_provider } : {}),
       ...(config.service_tier ? { serviceTier: config.service_tier } : {}),

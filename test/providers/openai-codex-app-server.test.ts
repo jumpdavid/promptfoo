@@ -1886,6 +1886,7 @@ describe('OpenAICodexAppServerProvider', () => {
     );
     expect(threadResume.params).toMatchObject({
       threadId: 'thr_existing',
+      excludeTurns: true,
       approvalPolicy: 'never',
       sandbox: 'read-only',
       serviceTier: 'flex',
